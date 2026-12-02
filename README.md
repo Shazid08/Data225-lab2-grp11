@@ -11,7 +11,7 @@ This project picks up from [the MySQL version](https://github.com/Shazid08/tmdb-
 | `denormalize.py` | Merges movies metadata, credits, keywords and links into one denormalized dataset (type fixes, null and zero-value handling, de-duplication) |
 | `Transfer.ipynb` | Connects to MongoDB Atlas and uploads the denormalized CSV as documents |
 | `iteration.ipynb` | MongoDB queries and iterations run on the uploaded collection |
-| `Queries.pdf` | The lab's queries and their outputs |
+| `Queries.pdf` | The project's queries and their outputs |
 
 ## 📊 Data
 
