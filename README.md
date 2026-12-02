@@ -1,8 +1,8 @@
-# 🍃 DATA 225 Lab 2: The Movies Dataset in MongoDB
+# 🍃 TMDB Movies: MySQL to MongoDB Migration
 
-Group 11 lab for **DATA 225: Database Systems for Analytics** at San José State University (SJSU).
+A three-person group project on database systems for analytics.
 
-Lab 2 picks up from [Lab 1](https://github.com/Shazid08/Data225-lab1-grp11), which used relational MySQL. Here the same movie data is **denormalized** into documents and loaded into **MongoDB Atlas**, then queried as a NoSQL store.
+This project picks up from [the MySQL version](https://github.com/Shazid08/tmdb-mysql-database), which modelled the data relationally. Here the same movie data is **denormalized** into documents and loaded into **MongoDB Atlas**, then queried as a NoSQL store.
 
 ## 📂 Contents
 
